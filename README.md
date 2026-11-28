@@ -45,6 +45,3 @@ mvn compile
 
 All credit for the language design and the structure of this implementation goes to Robert Nystrom and [*Crafting Interpreters*](https://craftinginterpreters.com/), which is free to read online.
 
-## License
-
-<!-- TODO: choose a license (MIT is a common default) and add a LICENSE file. -->

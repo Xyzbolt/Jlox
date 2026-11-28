@@ -21,7 +21,7 @@ I have written extensive documentation of the process of learning and understand
 - [x] Lexical scanning
 - [x] Recursive-descent parser and expression AST
 - [x] Statements, variables and scope
-- [ ] Control flow (`if`, `while`, `for`) (Currently Working on)
+- [ ] Control flow (`if`, `while`, `for`) `<- Currently Working on`
 - [ ] Functions and closures
 - [ ] Resolver / static variable binding
 - [ ] Classes, `this`, and inheritance

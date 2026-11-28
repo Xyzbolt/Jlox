@@ -3,7 +3,6 @@
 A tree-walk interpreter for the [Lox](https://craftinginterpreters.com/the-lox-language.html) programming language, written in Java by following Robert Nystrom's [*Crafting Interpreters*](https://craftinginterpreters.com/).
 
 ![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=white)
-![Build](https://img.shields.io/badge/build-Maven-181717?style=flat-square&logo=apachemaven&logoColor=white)
 
 ## About
 
@@ -13,16 +12,16 @@ Jlox is built from scratch with no parsing libraries. Source code goes through t
 source  →  Scanner  →  tokens  →  Parser  →  AST  →  Interpreter  →  output
 ```
 
-<!-- TODO: add a line on anything you did differently from the book, or any extensions/challenges you completed. -->
+## Documentation
+
+I have written extensive documentation of the process of learning and understanding the compiler process, these can be found inside the documentations folder.
 
 ## Features
 
-Tick off what your implementation covers:
-
-- [ ] Lexical scanning
-- [ ] Recursive-descent parser and expression AST
-- [ ] Statements, variables and scope
-- [ ] Control flow (`if`, `while`, `for`)
+- [x] Lexical scanning
+- [x] Recursive-descent parser and expression AST
+- [x] Statements, variables and scope
+- [ ] Control flow (`if`, `while`, `for`) (Currently Working on)
 - [ ] Functions and closures
 - [ ] Resolver / static variable binding
 - [ ] Classes, `this`, and inheritance
@@ -32,8 +31,7 @@ Tick off what your implementation covers:
 
 ### Prerequisites
 
-- JDK 17 or newer <!-- TODO: confirm the version in pom.xml -->
-- [Maven](https://maven.apache.org/)
+- JDK 17 or newer
 
 ### Build
 
@@ -41,37 +39,6 @@ Tick off what your implementation covers:
 git clone https://github.com/Xyzbolt/Jlox.git
 cd Jlox
 mvn compile
-```
-
-### Run
-
-```bash
-# Start the REPL
-java -cp target/classes <package>.Lox
-
-# Run a script
-java -cp target/classes <package>.Lox path/to/script.lox
-```
-
-<!-- TODO: replace <package>.Lox with your real main class. -->
-
-## Example
-
-```lox
-fun fib(n) {
-  if (n < 2) return n;
-  return fib(n - 1) + fib(n - 2);
-}
-
-print fib(10); // 55
-```
-
-## Project Structure
-
-```
-Jlox/
-├── src/       # Scanner, parser, AST, interpreter
-└── pom.xml    # Maven build configuration
 ```
 
 ## Acknowledgements

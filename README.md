@@ -6,7 +6,7 @@ A tree-walk interpreter for the [Lox](https://craftinginterpreters.com/the-lox-l
 
 ## About
 
-Jlox is built from scratch with no parsing libraries. Source code goes through the classic pipeline:
+Jlox is built from scratch with no parsing libraries. Source code goes through the interpreter pipeline:
 
 ```
 source  →  Scanner  →  tokens  →  Parser  →  AST  →  Interpreter  →  output

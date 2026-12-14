@@ -1,8 +1,3 @@
----
-Skills: 
- - Programming
-title: Crafting Interpreters
----
 
 # Outline
 ---

@@ -14,7 +14,7 @@ source  →  Scanner  →  tokens  →  Parser  →  AST  →  Interpreter  → 
 
 ## Documentation
 
-I have written extensive documentation of the process of learning and understanding the compiler process, these can be found inside the documentations folder.
+I have written extensive documentation of the process of learning and understanding the compiler process, these can be found inside the (Documentation)[https://github.com/Xyzbolt/Jlox/tree/main/Documentation] folder.
 
 ## Features
 

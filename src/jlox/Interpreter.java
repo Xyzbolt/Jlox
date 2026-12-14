@@ -2,7 +2,7 @@ package jlox;
 
 class Interpreter implements Expr.Visitor<Object> {
 
-  public void  interpret(Expr expression) {
+  public void interpret(Expr expression) {
     try {
     Object value = evaluate(expression);
     System.out.println(stringify(value));
@@ -83,16 +83,21 @@ class Interpreter implements Expr.Visitor<Object> {
         return (double)left + (double)right;
       }
 
-      if (left instanceof String && right instanceof String) {
-        return (String)left + (String)right;
+      if (left instanceof String || right instanceof String) {
+        return stringify(left) + stringify(right);
       }
-      throw new RuntimeError(expr.operator, "Operands both need to be either strings of numbers.");
+      throw new RuntimeError(expr.operator, "Operands both need to be either strings or numbers.");
       case MINUS:
       checkNumberOperand(expr.operator, left, right);
       return (double)left - (double)right;
       case SLASH:
       checkNumberOperand(expr.operator, left, right);
+      if ((double)right == 0) {
+        throw new RuntimeError(expr.operator, "Cannot divide by 0");
+      }
+      else {
       return (double)left / (double)right;
+      }
       case STAR:
       checkNumberOperand(expr.operator, left, right);
       return (double)left * (double)right;
